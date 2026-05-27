@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "ordervpdate",
+        "uuid": 9967456,
+        "checksum": "bgn7fs"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
